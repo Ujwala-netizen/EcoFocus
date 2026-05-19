@@ -1,0 +1,33 @@
+.task-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+}
+
+.task-input button {
+  padding: 10px;
+  border: none;
+  background: #40916c;
+  color: white;
+  border-radius: 8px;
+}
+
+li {
+  list-style: none;
+  background: #d8f3dc;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}

@@ -1,0 +1,22 @@
+.timer-container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.timer-display {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.timer-buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #40916c;
+  color: white;
+  cursor: pointer;
+}
